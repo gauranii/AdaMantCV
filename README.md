@@ -1,5 +1,7 @@
 # AdaMantCV: Adaptive Mantel Test with Cross-Validation
 
+**Do people with similar genetic information tend to have similar brain imaging information? A Mantel test whose ridge penalty is chosen by cross-validation, for testing many genetic variants against brain imaging at once.**
+
 [![CI](https://github.com/gauranii/AdaMantCV/actions/workflows/ci.yml/badge.svg)](https://github.com/gauranii/AdaMantCV/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
