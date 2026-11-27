@@ -1,11 +1,23 @@
 # AdaMantCV: Adaptive Mantel Test with Cross-Validation
 
+[![CI](https://github.com/gauranii/AdaMantCV/actions/workflows/ci.yml/badge.svg)](https://github.com/gauranii/AdaMantCV/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Code for
 
 > Gauran, I. I., Xue, G., Chen, C., Ombao, H., and Yu, Z. (2022). Ridge
 > Penalization in High Dimensional Testing with Applications to Imaging
 > Genetics. *Frontiers in Neuroscience* 16:836100.
 > [doi.org/10.3389/fnins.2022.836100](https://doi.org/10.3389/fnins.2022.836100)
+
+One command rebuilds the tables and figures, checks them against the paper
+and runs the tests (needs [Nix](https://nixos.org) with flakes):
+
+```sh
+nix flake check
+```
+
+To cite, see [Citation](#citation). The code is under the MIT License.
 
 ## The idea
 
@@ -68,4 +80,24 @@ pinned software versions.
 
 ## Citation
 
-Please cite the paper above when you use this code.
+Please cite the paper when you use this code:
+
+```bibtex
+@article{gauran2022ridge,
+  author  = {Gauran, I. I. and Xue, G. and Chen, C. and Ombao, H. and Yu, Z.},
+  title   = {Ridge Penalization in High Dimensional Testing with Applications to Imaging Genetics},
+  journal = {Frontiers in Neuroscience},
+  volume  = {16},
+  pages   = {836100},
+  year    = {2022},
+  doi     = {10.3389/fnins.2022.836100}
+}
+```
+
+`CITATION.cff` holds the same reference, so GitHub shows it under "Cite this
+repository".
+
+## License
+
+The code is under the MIT License ([LICENSE](LICENSE)). The data files keep
+the terms of their sources (see Data).
